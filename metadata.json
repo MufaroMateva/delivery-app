@@ -1,0 +1,6 @@
+{
+  "name": "Delta Beverages Delivery",
+  "description": "Premium mobile portal for Delta Beverages Zimbabwe. Browse lager catalogs, place orders, calculate conditional delivery fees, and track your rider in real time.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
